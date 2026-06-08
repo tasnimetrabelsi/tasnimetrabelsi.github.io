@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tasnim Trabelsi | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <div id="preloader"><div class="loader-ring"><div></div><div></div><div></div><div></div></div></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">TT<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-badge"><span class="badge-dot"></span>Open to opportunities · Data Science &amp; AI</div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Tasnim<br/><span>Trabelsi</span></h1>
+        <div class="hero-typewriter"><span id="typewriter"></span><span class="cursor-blink">|</span></div>
+        <p class="hero-desc">
+          4th-year Engineering student at <strong>ESPRIT</strong> · Data Science &amp; AI specialization.
+          Passionate about machine learning, deep learning, and building intelligent end-to-end solutions.
+        </p>
+        <div class="hero-info-row">
+          <span><i class="fas fa-map-marker-alt"></i> Manouba, Tunisia</span>
+          <span><i class="fas fa-phone"></i> +216 52 255 075</span>
+          <span><i class="fas fa-envelope"></i> tasnimetrabelsi22@gmail.com</span>
+        </div>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> See My Work</a>
+          <a href="./CV_Tasnim_Trabelsi.docx" class="btn btn-outline" download><i class="fas fa-download"></i> Download CV</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/tasnimetrabelsi" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/tasnime-trabelsi" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:tasnimetrabelsi22@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-wrapper">
+          <div class="photo-ring"></div>
+          <div class="photo-inner"><img src="./1757773049633.jpeg" alt="Tasnim Trabelsi"/></div>
+          <div class="photo-badge badge-ai"><i class="fas fa-brain"></i><span>AI</span></div>
+          <div class="photo-badge badge-data"><i class="fas fa-chart-bar"></i><span>Data</span></div>
+          <div class="photo-badge badge-iot"><i class="fas fa-microchip"></i><span>IoT</span></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator"><i class="fas fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-reveal>
+          <p>I'm a 4th-year Computer Engineering student at <strong>ESPRIT</strong>, specializing in <strong>Data Science &amp; AI</strong>. My journey started with a Licence in Embedded Systems &amp; IoT at the Faculté des Sciences de Bizerte, giving me strong hardware roots before diving into the AI engineering cycle.</p>
+          <p>I build end-to-end intelligent systems — from training deep learning models and fine-tuning LLMs with LoRA, to deploying multi-agent AI architectures and building Flutter mobile apps with real-time Firebase backends.</p>
+          <p>Outside academics, I'm involved in the tech community as a former <strong>Hardware Manager at Smartech Club FSB</strong> and an active member of <strong>ENACTUS</strong>.</p>
+          <div class="about-highlights">
+            <div class="highlight-item"><i class="fas fa-graduation-cap"></i><span>Engineering student — ESPRIT (Data Science &amp; AI)</span></div>
+            <div class="highlight-item"><i class="fas fa-language"></i><span>French B2 · English B2 · Arabic Native · Spanish basics</span></div>
+            <div class="highlight-item"><i class="fas fa-map-marker-alt"></i><span>Manouba, Tunisia</span></div>
+            <div class="highlight-item"><i class="fas fa-users"></i><span>Smartech Club FSB · ENACTUS member</span></div>
+          </div>
+        </div>
+        <div class="about-stats-col" data-reveal>
+          <div class="stat-grid">
+            <div class="stat-card"><div class="stat-icon"><i class="fas fa-code-branch"></i></div><h3>6+</h3><p>Projects</p></div>
+            <div class="stat-card"><div class="stat-icon"><i class="fas fa-briefcase"></i></div><h3>4</h3><p>Internships</p></div>
+            <div class="stat-card"><div class="stat-icon"><i class="fas fa-certificate"></i></div><h3>6</h3><p>Certifications</p></div>
+            <div class="stat-card"><div class="stat-icon"><i class="fas fa-brain"></i></div><h3>AI</h3><p>Specialization</p></div>
+          </div>
+          <div class="education-timeline">
+            <h3 class="timeline-label"><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="edu-item"><div class="edu-dot"></div><div class="edu-info"><strong>Cycle Ingénieur — Data Science &amp; AI</strong><span>ESPRIT · Sep 2024 – Jun 2027</span></div></div>
+            <div class="edu-item"><div class="edu-dot"></div><div class="edu-info"><strong>Licence — Systèmes Embarqués &amp; IoT</strong><span>Faculté des Sciences de Bizerte · 2021 – 2024</span></div></div>
+            <div class="edu-item"><div class="edu-dot edu-dot-end"></div><div class="edu-info"><strong>Baccalauréat Mathématiques</strong><span>Lycée Hannibal, Tébourba · 2020 – 2021</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Work History</span>
+        <h2 class="section-title">My <span>Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"><i class="fas fa-network-wired"></i></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-company"><h3>CARTE Assurances</h3><span class="tl-type intern">IT &amp; Sys Admin</span></div>
+              <span class="tl-date"><i class="fas fa-calendar"></i> Jul 2025 – Aug 2025</span>
+            </div>
+            <h4 class="tl-project">IT Administration &amp; Systems Monitoring</h4>
+            <ul class="tl-bullets">
+              <li>Processed and analyzed client files, managed claims and contract updates</li>
+              <li>Monitored internal systems via <strong>Nagios</strong> — network monitoring and automated alerts</li>
+              <li>Contributed to optimizing internal procedures and client support</li>
+              <li>Proposed automation improvements to reduce administrative overhead</li>
+            </ul>
+            <div class="tl-tech"><span>Nagios</span><span>Linux</span><span>Virtualisation</span><span>IT Admin</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"><i class="fas fa-mobile-alt"></i></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-company"><h3>KIA Tunisie</h3><span class="tl-type pfe">Mobile Dev</span></div>
+              <span class="tl-date"><i class="fas fa-calendar"></i> Jul 2024 – Aug 2024</span>
+            </div>
+            <h4 class="tl-project">Marketing Project Tracking Mobile App</h4>
+            <ul class="tl-bullets">
+              <li>Developed a <strong>Flutter</strong> mobile app for tracking marketing department projects</li>
+              <li>Integrated <strong>Firebase</strong> for real-time data management and user authentication</li>
+              <li>Collaborated with the IT team to gather requirements and deliver the app</li>
+            </ul>
+            <div class="tl-tech"><span>Flutter</span><span>Firebase</span><span>Dart</span><span>Data Analysis</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"><i class="fas fa-bus"></i></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-company"><h3>TRANSTU</h3><span class="tl-type perf">IoT &amp; Embedded</span></div>
+              <span class="tl-date"><i class="fas fa-calendar"></i> Feb 2024 – May 2024</span>
+            </div>
+            <h4 class="tl-project">Smart Bus GPS Fleet Management System</h4>
+            <ul class="tl-bullets">
+              <li>Designed an intelligent bus fleet tracking system integrating <strong>GPS sensors</strong></li>
+              <li>Built a <strong>Flutter</strong> mobile and web app for real-time monitoring and incident notifications</li>
+              <li>Used <strong>ESP32</strong> and <strong>Firebase</strong> for hardware GPS communication</li>
+            </ul>
+            <div class="tl-tech"><span>GPS Devices</span><span>C++</span><span>ESP32</span><span>Flutter</span><span>Firebase</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"><i class="fas fa-industry"></i></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div class="tl-company"><h3>SAGEMCOM</h3><span class="tl-type init">Software Dev</span></div>
+              <span class="tl-date"><i class="fas fa-calendar"></i> Jun 2023 – Jul 2023</span>
+            </div>
+            <h4 class="tl-project">Production Line Intervention App</h4>
+            <ul class="tl-bullets">
+              <li>Developed a <strong>Qt Creator / Python</strong> desktop app for employee interventions in production lines</li>
+              <li>Participated in functional testing and feature validation with the test team</li>
+            </ul>
+            <div class="tl-tech"><span>Qt Creator</span><span>Python</span><span>Desktop App</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+      </div>
+      <div class="skills-wrapper">
+
+        <div class="skill-group" data-reveal>
+          <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-brain"></i></div><h3>AI &amp; Machine Learning</h3></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+            <div class="skill-item"><i class="fas fa-robot"></i><span>Scikit-learn</span></div>
+            <div class="skill-item"><i class="fas fa-network-wired"></i><span>TensorFlow / Keras</span></div>
+            <div class="skill-item"><i class="fas fa-layer-group"></i><span>Deep Learning</span></div>
+            <div class="skill-item"><i class="fas fa-table"></i><span>Pandas / NumPy</span></div>
+            <div class="skill-item"><i class="fas fa-code"></i><span>LoRA Fine-Tuning (LLMs)</span></div>
+            <div class="skill-item"><i class="fas fa-eye"></i><span>Computer Vision</span></div>
+            <div class="skill-item"><i class="fas fa-comments"></i><span>LLM / RAG / Agents</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-chart-bar"></i></div><h3>Data &amp; BI</h3></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-chart-bar"></i><span>Power BI</span></div>
+            <div class="skill-item"><i class="fas fa-database"></i><span>MySQL / Firebase</span></div>
+            <div class="skill-item"><i class="fas fa-leaf"></i><span>MongoDB</span></div>
+            <div class="skill-item"><i class="fas fa-search"></i><span>ChromaDB (Vector DB)</span></div>
+            <div class="skill-item"><i class="fas fa-project-diagram"></i><span>Data Analysis</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-mobile-alt"></i></div><h3>Mobile &amp; Web Dev</h3></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-mobile-alt"></i><span>Flutter / Dart</span></div>
+            <div class="skill-item"><i class="fas fa-fire"></i><span>Firebase / Firestore</span></div>
+            <div class="skill-item"><i class="fab fa-java"></i><span>JavaFX / Java</span></div>
+            <div class="skill-item"><i class="fab fa-php"></i><span>PHP / Symfony</span></div>
+            <div class="skill-item"><i class="fas fa-server"></i><span>FastAPI</span></div>
+            <div class="skill-item"><i class="fab fa-react"></i><span>Next.js</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-microchip"></i></div><h3>Embedded &amp; IoT</h3></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-microchip"></i><span>ESP32 / ESP8266</span></div>
+            <div class="skill-item"><i class="fas fa-memory"></i><span>STM32</span></div>
+            <div class="skill-item"><i class="fas fa-server"></i><span>FPGA</span></div>
+            <div class="skill-item"><i class="fas fa-code"></i><span>VHDL / C++</span></div>
+            <div class="skill-item"><i class="fas fa-satellite-dish"></i><span>GPS Sensors</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-tools"></i></div><h3>Tools &amp; Environments</h3></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-chart-line"></i><span>Nagios (Monitoring)</span></div>
+            <div class="skill-item"><i class="fas fa-sitemap"></i><span>n8n (Automation)</span></div>
+            <div class="skill-item"><i class="fas fa-desktop"></i><span>Qt Creator</span></div>
+            <div class="skill-item"><i class="fas fa-microchip"></i><span>Intel Quartus Prime</span></div>
+            <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git / GitHub</span></div>
+            <div class="skill-item"><i class="fab fa-linux"></i><span>Linux / Windows</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group" data-reveal>
+          <div class="skill-group-header"><div class="skill-group-icon"><i class="fas fa-comments"></i></div><h3>Languages</h3></div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-flag"></i><span>Arabic — Native</span></div>
+            <div class="skill-item"><i class="fas fa-flag"></i><span>French — B2</span></div>
+            <div class="skill-item"><i class="fas fa-flag"></i><span>English — B2</span></div>
+            <div class="skill-item"><i class="fas fa-flag"></i><span>Spanish — Basics</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span>Projects</span></h2>
+      </div>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="genai">GenAI / LLM</button>
+        <button class="filter-btn" data-filter="telecom">Telecom</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="iot">IoT</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+      </div>
+      <div class="projects-grid">
+
+        <!-- ArchiGuide -->
+        <div class="project-card featured-card" data-category="ai genai" data-reveal>
+          <div class="featured-label"><i class="fas fa-star"></i> Latest Project</div>
+          <div class="project-screenshots">
+            <div class="screenshots-track" id="archi-track">
+              <img src="./archiguide.jpeg" alt="ArchiGuide screenshot 1"/>
+              <img src="./archiguide2.jpeg" alt="ArchiGuide screenshot 2"/>
+              <img src="./archiguide3.jpeg" alt="ArchiGuide screenshot 3"/>
+            </div>
+            <button class="ss-prev" onclick="slideScreenshots('archi-track',-1)"><i class="fas fa-chevron-left"></i></button>
+            <button class="ss-next" onclick="slideScreenshots('archi-track',1)"><i class="fas fa-chevron-right"></i></button>
+            <div class="ss-dots" id="archi-dots">
+              <span class="ss-dot active"></span><span class="ss-dot"></span><span class="ss-dot"></span>
+            </div>
+          </div>
+          <div class="project-card-top" style="margin-top:1rem">
+            <div class="project-icon-wrap" style="--icon-color:#8b5cf6"><i class="fas fa-building"></i></div>
+            <div class="project-links"><a href="#" class="proj-link"><i class="fab fa-github"></i></a></div>
+          </div>
+          <span class="project-category-tag">GenAI · Computer Vision · LLM · 4th Year</span>
+          <h3>ArchiGuide — AI Architecture Platform</h3>
+          <p>Full AI platform for architecture combining <strong>Computer Vision</strong>, <strong>LLMs</strong>, and <strong>Generative AI</strong>. Built a dual-encoder (ResNet-101 + EfficientNetV2) with Cross-Attention + Transformer Decoder for floor plan captioning on CubiCasa5K. Fine-tuned <strong>Phi-3 Mini (3.8B)</strong> with <strong>LoRA</strong> (only 13M trained params) for architectural brief analysis. Integrated Google Gemini Flash 2.0 for Visual Q&amp;A and FLUX for sketch generation. Complete platform with collaborative dashboard, project management, messaging, and 3D visualization.</p>
+          <div class="project-tech"><span>Python</span><span>ResNet-101</span><span>EfficientNetV2</span><span>LoRA</span><span>Phi-3 Mini</span><span>Gemini Flash</span><span>FastAPI</span><span>Next.js</span></div>
+        </div>
+
+        <!-- QoS Buddy -->
+        <div class="project-card featured-card" data-category="ai telecom" data-reveal>
+          <div class="featured-label"><i class="fas fa-star"></i> Featured</div>
+          <div class="project-screenshots">
+            <div class="screenshots-track" id="qos-track">
+              <img src="./qos buddy interfce.jpeg" alt="QoS Buddy interface"/>
+              <img src="./qos2.jpeg" alt="QoS Buddy dashboard"/>
+              <img src="./qos 3.jpeg" alt="QoS Buddy anomaly detection"/>
+              <img src="./qos4.jpeg" alt="QoS Buddy prediction"/>
+              <img src="./qos5.jpeg" alt="QoS Buddy diagnostics"/>
+              <img src="./qos6.jpeg" alt="QoS Buddy agents"/>
+              <img src="./qos7.jpeg" alt="QoS Buddy analytics"/>
+              <img src="./qos buddy project done.jpeg" alt="QoS Buddy team"/>
+            </div>
+            <button class="ss-prev" onclick="slideScreenshots('qos-track',-1)"><i class="fas fa-chevron-left"></i></button>
+            <button class="ss-next" onclick="slideScreenshots('qos-track',1)"><i class="fas fa-chevron-right"></i></button>
+            <div class="ss-dots" id="qos-dots">
+              <span class="ss-dot active"></span><span class="ss-dot"></span><span class="ss-dot"></span>
+              <span class="ss-dot"></span><span class="ss-dot"></span><span class="ss-dot"></span>
+              <span class="ss-dot"></span><span class="ss-dot"></span>
+            </div>
+          </div>
+          <div class="project-card-top" style="margin-top:1rem">
+            <div class="project-icon-wrap" style="--icon-color:#0ea5e9"><i class="fas fa-broadcast-tower"></i></div>
+            <div class="project-links"><a href="https://lnkd.in/gnz2RV3r" class="proj-link" target="_blank"><i class="fas fa-external-link-alt"></i></a></div>
+          </div>
+          <span class="project-category-tag">AI Agents · Telecom · PIDEV @ ESPRIT</span>
+          <h3>QoS Buddy — Intelligent Telecom Network Analytics</h3>
+          <p>End-to-end AI platform for telecom QoS monitoring. <strong>5 specialized AI agents</strong>: Orchestrator, DetectionAgent (Autoencoder + Z-Score), PredictionAgent (RandomForest R²=0.941 + DriftDetector), DiagnosticAgent (100+ zones, 7 expert rules, RCA), and TelecomAdvisorAgent (RAG Chatbot with ChromaDB + LLM). Achieved 40% reduction in MTTD, 95% diagnosis accuracy, and $500K saved in CAPEX. 6 role-based dashboards, 3 user roles. Supervised by Amaris Consulting @ ESPRIT.</p>
+          <div class="project-tech"><span>Python</span><span>TensorFlow</span><span>Scikit-learn</span><span>ChromaDB</span><span>FastAPI</span><span>Power BI</span><span>RAG</span><span>AI Agents</span></div>
+        </div>
+
+        <!-- Breast Cancer -->
+        <div class="project-card" data-category="ai" data-reveal>
+          <div class="project-card-top">
+            <div class="project-icon-wrap" style="--icon-color:#f472b6"><i class="fas fa-heartbeat"></i></div>
+            <div class="project-links"><a href="#" class="proj-link"><i class="fab fa-github"></i></a></div>
+          </div>
+          <span class="project-category-tag">Machine Learning · Data Science</span>
+          <h3>Breast Cancer Detection — ML Classification</h3>
+          <p>Classification model on the <strong>WDBC dataset</strong>. Data preprocessing, feature engineering, and comparison of <strong>6 ML algorithms</strong> (SVM, Random Forest, KNN, etc.) with Scikit-learn and Pandas to select the best-performing model.</p>
+          <div class="project-tech"><span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>SVM</span><span>Random Forest</span><span>KNN</span></div>
+        </div>
+
+        <!-- JavaFX Symfony -->
+        <div class="project-card" data-category="web" data-reveal>
+          <div class="project-card-top">
+            <div class="project-icon-wrap" style="--icon-color:#10b981"><i class="fas fa-laptop-code"></i></div>
+            <div class="project-links"><a href="#" class="proj-link"><i class="fab fa-github"></i></a></div>
+          </div>
+          <span class="project-category-tag">Full-Stack · Integration Project</span>
+          <h3>JavaFX / Symfony — Web &amp; Desktop Platform</h3>
+          <p>Full-stack integration project with a reactive <strong>JavaFX</strong> front-office (interactive modules, optimized UX) backed by a <strong>Symfony</strong> architecture with secure data management and REST API integration.</p>
+          <div class="project-tech"><span>JavaFX</span><span>Symfony</span><span>PHP</span><span>MySQL</span><span>Java</span></div>
+        </div>
+
+        <!-- Smart Bus -->
+        <div class="project-card" data-category="iot mobile" data-reveal>
+          <div class="project-card-top">
+            <div class="project-icon-wrap" style="--icon-color:#f59e0b"><i class="fas fa-bus"></i></div>
+            <div class="project-links"><a href="#" class="proj-link"><i class="fab fa-github"></i></a></div>
+          </div>
+          <span class="project-category-tag">IoT · Mobile · GPS · TRANSTU</span>
+          <h3>Smart Bus Fleet Management System</h3>
+          <p>Intelligent bus fleet tracking with GPS. <strong>Flutter</strong> mobile &amp; web app for real-time monitoring, schedules, and incident notifications. <strong>ESP32</strong> and Firebase for hardware GPS integration.</p>
+          <div class="project-tech"><span>Flutter</span><span>ESP32</span><span>Firebase</span><span>GPS</span><span>C++</span></div>
+        </div>
+
+        <!-- KIA App -->
+        <div class="project-card" data-category="mobile" data-reveal>
+          <div class="project-card-top">
+            <div class="project-icon-wrap" style="--icon-color:#3b82f6"><i class="fas fa-tasks"></i></div>
+            <div class="project-links"><a href="#" class="proj-link"><i class="fab fa-github"></i></a></div>
+          </div>
+          <span class="project-category-tag">Mobile · Internship @ KIA Tunisie</span>
+          <h3>KIA Marketing Project Tracker</h3>
+          <p><strong>Flutter</strong> mobile app for tracking marketing department projects at KIA Tunisie, with <strong>Firebase</strong> real-time data management and user authentication.</p>
+          <div class="project-tech"><span>Flutter</span><span>Firebase</span><span>Dart</span><span>Android</span></div>
+        </div>
+
+        <!-- SAGEMCOM -->
+        <div class="project-card" data-category="web" data-reveal>
+          <div class="project-card-top">
+            <div class="project-icon-wrap" style="--icon-color:#6366f1"><i class="fas fa-industry"></i></div>
+            <div class="project-links"><a href="#" class="proj-link"><i class="fab fa-github"></i></a></div>
+          </div>
+          <span class="project-category-tag">Desktop App · Internship @ SAGEMCOM</span>
+          <h3>SAGEMCOM Production Intervention App</h3>
+          <p>Desktop app with <strong>Qt Creator and Python</strong> to streamline employee interventions in SAGEMCOM production lines. Functional testing and validation with the test team.</p>
+          <div class="project-tech"><span>Qt Creator</span><span>Python</span><span>Desktop</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifi<span>cations</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-badge"><img src="./oracle cloud certif.png" alt="Oracle Badge"/></div>
+          <div class="cert-body">
+            <span class="cert-org">Oracle</span>
+            <h3>OCI 2025 — Data Science Professional</h3>
+            <p>Professional-level certification covering OCI Data Science platform, model training, and deployment pipelines at cloud scale.</p>
+            <div class="cert-meta"><span class="cert-level cert-gold"><i class="fas fa-star"></i> Professional</span></div>
+          </div>
+        </div>
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-badge"><img src="./oracle cloud certif.png" alt="Oracle Badge"/></div>
+          <div class="cert-body">
+            <span class="cert-org">Oracle</span>
+            <h3>OCI 2025 — AI Foundations Associate</h3>
+            <p>Foundational certification in OCI AI services, ML concepts, and Oracle AI solutions.</p>
+            <div class="cert-meta"><span class="cert-level cert-blue"><i class="fas fa-award"></i> Associate</span></div>
+          </div>
+        </div>
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-badge cert-badge-icon" style="--badge-color:#76b900"><i class="fas fa-exclamation-triangle"></i></div>
+          <div class="cert-body">
+            <span class="cert-org">NVIDIA DLI</span>
+            <h3>Applications of AI for Anomaly Detection</h3>
+            <p>AI-powered anomaly detection techniques using NVIDIA's deep learning ecosystem on real-world datasets.</p>
+            <div class="cert-meta"><span class="cert-date"><i class="fas fa-calendar-check"></i> Jan 2026 · ID: tsySqX7j...</span><span class="cert-level cert-green"><i class="fas fa-award"></i> NVIDIA DLI</span></div>
+          </div>
+        </div>
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-badge cert-badge-icon" style="--badge-color:#76b900"><i class="fas fa-layer-group"></i></div>
+          <div class="cert-body">
+            <span class="cert-org">NVIDIA DLI</span>
+            <h3>Fundamentals of Deep Learning</h3>
+            <p>Neural network architectures, CNNs, training techniques, and practical deep learning implementation.</p>
+            <div class="cert-meta"><span class="cert-date"><i class="fas fa-calendar-check"></i> Jan 2026 · ID: 1tO0Ys3I...</span><span class="cert-level cert-green"><i class="fas fa-award"></i> NVIDIA DLI</span></div>
+          </div>
+        </div>
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-badge"><img src="./certif powerbi.jpeg" alt="Power BI Certificate"/></div>
+          <div class="cert-body">
+            <span class="cert-org">365 Data Science</span>
+            <h3>Power BI — Certificate of Achievement</h3>
+            <p>Interactive dashboards, DAX formulas, and business intelligence reporting. Transforms raw data into actionable insights.</p>
+            <div class="cert-meta"><span class="cert-level cert-gold"><i class="fas fa-chart-pie"></i> Data Viz</span></div>
+          </div>
+        </div>
+
+        <div class="cert-card" data-reveal>
+          <div class="cert-badge"><img src="./certif crud operation.jpeg" alt="MongoDB Certificate"/></div>
+          <div class="cert-body">
+            <span class="cert-org">MongoDB</span>
+            <h3>CRUD Operations in MongoDB</h3>
+            <p>Create, Read, Update, Delete operations in MongoDB — aggregation pipelines and data modeling best practices.</p>
+            <div class="cert-meta"><span class="cert-level cert-green"><i class="fas fa-database"></i> Database</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+      </div>
+      <p class="contact-subtitle">Open to internship opportunities, research collaborations, or a great tech conversation. Currently seeking a <strong>PFE internship in Data Science, AI, or Telecom</strong>.</p>
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <div class="contact-card"><a href="mailto:tasnimetrabelsi22@gmail.com" class="contact-item-link"><div class="contact-item-icon"><i class="fas fa-envelope"></i></div><div class="contact-item-text"><span>Email</span><strong>tasnimetrabelsi22@gmail.com</strong></div></a></div>
+          <div class="contact-card"><a href="tel:+21652255075" class="contact-item-link"><div class="contact-item-icon" style="--ci:#10b981"><i class="fas fa-phone"></i></div><div class="contact-item-text"><span>Phone</span><strong>+216 52 255 075</strong></div></a></div>
+          <div class="contact-card"><div class="contact-item-link"><div class="contact-item-icon" style="--ci:#f59e0b"><i class="fas fa-map-marker-alt"></i></div><div class="contact-item-text"><span>Location</span><strong>Manouba, Tunisia</strong></div></div></div>
+          <div class="contact-card"><div class="contact-item-link"><div class="contact-item-icon" style="--ci:#8b5cf6"><i class="fas fa-graduation-cap"></i></div><div class="contact-item-text"><span>University</span><strong>ESPRIT — Data Science &amp; AI</strong></div></div></div>
+          <div class="contact-socials">
+            <a href="https://github.com/tasnimetrabelsi" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/tasnime-trabelsi" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:tasnimetrabelsi22@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" data-reveal>
+          <div class="form-row">
+            <div class="form-group"><label>Your Name</label><input type="text" placeholder="John Doe" required/></div>
+            <div class="form-group"><label>Your Email</label><input type="email" placeholder="john@example.com" required/></div>
+          </div>
+          <div class="form-group"><label>Subject</label><input type="text" placeholder="Internship / Collaboration"/></div>
+          <div class="form-group"><label>Message</label><textarea rows="6" placeholder="Tell me about the opportunity..." required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">TT<span>.</span></div>
+      <p>Designed &amp; built by <strong>Tasnim Trabelsi</strong> · 2025</p>
+      <p class="footer-sub">ESPRIT · Data Science &amp; AI · Manouba, Tunisia</p>
+      <div class="footer-socials">
+        <a href="https://github.com/tasnimetrabelsi" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/tasnime-trabelsi" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:tasnimetrabelsi22@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
